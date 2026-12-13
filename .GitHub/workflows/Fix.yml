@@ -1,0 +1,33 @@
+name: Fix release info repo
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Point release info, stars and downloads to the right repo
+        run: |
+          pip install markdown
+          sed -i 's#var REPO = "[^"]*";#var REPO = "OrbitalLauncher/Orbital-Launcher";#' index.js
+          grep -rl 'Orbital-Android' content index.js index.html README.md 2>/dev/null | xargs -r sed -i 's/Orbital-Android/Orbital-Launcher/g'
+          python3 tools/build.py
+
+      - name: Commit and push
+        run: |
+          git add -A
+          git diff --cached --stat | tail -1
+          if git diff --cached --quiet; then
+            echo "Nothing to change"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Point release info to Orbital-Launcher"
+            git push
+          fi
