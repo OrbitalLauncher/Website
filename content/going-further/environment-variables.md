@@ -4,7 +4,7 @@ section: Going further
 order: 5
 desc: Add environment variables with custom_env.txt, for example to tune Zink.
 ---
-Copper reads a file called `custom_env.txt` before the game starts and sets every line in it as an environment variable.
+Orbital reads a file called `custom_env.txt` before the game starts and sets every line in it as an environment variable.
 
 ## Create the file
 

@@ -2,7 +2,7 @@
 title: Modpacks
 section: Going further
 order: 3
-desc: Installing and exporting modpacks in Copper, and which ones run well on phones.
+desc: Installing and exporting modpacks in Orbital, and which ones run well on phones.
 ---
 A modpack is a bundle of mods and settings, usually a `.zip` or `.mrpack`, that gives you modded Minecraft in one go. Popular ones are on [Modrinth](https://modrinth.com/modpacks) and [CurseForge](https://www.curseforge.com/minecraft/modpacks).
 

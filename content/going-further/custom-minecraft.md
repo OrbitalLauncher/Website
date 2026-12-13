@@ -7,7 +7,7 @@ desc: Make a modified copy of an old Minecraft version, for mods and modpacks th
 This guide is for old mods and modpacks that need Minecraft 1.2.4 or older. It is not for newcomers.
 
 !!! warning "Not for Babric or Cursed Fabric"
-    This guide does not apply to Babric or Cursed Fabric. Copper has built-in support for BTA (Better than Adventure!) and Legacy Fabric instead, see [Instances and mod loaders](features/instances-and-loaders.html).
+    This guide does not apply to Babric or Cursed Fabric. Orbital has built-in support for BTA (Better than Adventure!) and Legacy Fabric instead, see [Instances and mod loaders](features/instances-and-loaders.html).
 
 ## Steps
 

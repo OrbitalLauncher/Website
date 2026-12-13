@@ -1,40 +1,40 @@
 /* ==========================================================================
-Copper Launcher — Material 3 Expressive
-Seed: copper (#C05836). Light/dark via light-dark() + color-scheme.
+Orbital Launcher — Material 3 Expressive
+Seed: blurple (#5865F2). Light/dark via light-dark() + color-scheme.
 ========================================================================== */
 :root {
 color-scheme: light dark;
 /* ---- Color roles ---- */
---c-surface: light-dark(#fff8f5, #1a110d);
---c-surface-lowest: light-dark(#ffffff, #140c08);
---c-surface-low: light-dark(#fff1ea, #231a15);
---c-surface-container: light-dark(#fbebe3, #281e19);
---c-surface-high: light-dark(#f5e5dc, #332823);
---c-surface-highest: light-dark(#efdfd6, #3f332d);
---c-on-surface: light-dark(#211a16, #f1dfd7);
---c-on-surface-variant: light-dark(#52443c, #d8c2b8);
---c-outline: light-dark(#85736a, #a08d84);
---c-outline-variant: light-dark(#d8c2b8, #52443c);
---c-inverse-surface: light-dark(#362f2b, #f1dfd7);
---c-inverse-on-surface: light-dark(#fbeee8, #362f2b);
---c-primary: light-dark(#9a4521, #ffb596);
---c-on-primary: light-dark(#ffffff, #5a1c00);
---c-primary-container: light-dark(#ffdbcc, #7a2f0b);
---c-on-primary-container: light-dark(#380d00, #ffdbcc);
---c-primary-subtle: light-dark(#ffe9df, #4f1f08);
---c-on-primary-subtle: light-dark(#7a2f0b, #ffc9b0);
---c-secondary: light-dark(#77574a, #e7bdad);
---c-on-secondary: light-dark(#ffffff, #442a1e);
---c-secondary-container: light-dark(#f6ddd2, #5d4034);
---c-on-secondary-container: light-dark(#2c160d, #ffdbcc);
---c-secondary-subtle: light-dark(#fbe9e1, #46302a);
---c-on-secondary-subtle: light-dark(#5d4034, #ecc9ba);
---c-tertiary: light-dark(#6a5e2f, #d7c78d);
---c-on-tertiary: light-dark(#ffffff, #3a3000);
---c-tertiary-container: light-dark(#f4e3a7, #524618);
---c-on-tertiary-container: light-dark(#231c00, #f4e3a7);
---c-tertiary-subtle: light-dark(#f8edc6, #3f3610);
---c-on-tertiary-subtle: light-dark(#51460f, #e3d398);
+--c-surface: light-dark(#f8f9ff, #11131b);
+--c-surface-lowest: light-dark(#ffffff, #0d0d15);
+--c-surface-low: light-dark(#f2f3ff, #1b1b24);
+--c-surface-container: light-dark(#ecedfd, #1f2029);
+--c-surface-high: light-dark(#e6e7f7, #282a34);
+--c-surface-highest: light-dark(#e0e1f1, #343540);
+--c-on-surface: light-dark(#1b1b22, #dfe2f3);
+--c-on-surface-variant: light-dark(#454654, #c2c6da);
+--c-outline: light-dark(#747687, #8e90a2);
+--c-outline-variant: light-dark(#c2c6da, #454654);
+--c-inverse-surface: light-dark(#303037, #dfe2f3);
+--c-inverse-on-surface: light-dark(#eef0fc, #303037);
+--c-primary: light-dark(#454dcf, #bac5ff);
+--c-on-primary: light-dark(#ffffff, #201f81);
+--c-primary-container: light-dark(#dce2ff, #3234a9);
+--c-on-primary-container: light-dark(#0f1053, #dce2ff);
+--c-primary-subtle: light-dark(#eaedff, #21226e);
+--c-on-primary-subtle: light-dark(#3234a9, #cdd4ff);
+--c-secondary: light-dark(#565d81, #bac5f4);
+--c-on-secondary: light-dark(#ffffff, #2b2e4d);
+--c-secondary-container: light-dark(#dce1fe, #3f4567);
+--c-on-secondary-container: light-dark(#161a34, #dce2ff);
+--c-secondary-subtle: light-dark(#e9ecff, #2d354c);
+--c-on-secondary-subtle: light-dark(#3f4567, #c7cff7);
+--c-tertiary: light-dark(#774d76, #e8b2e7);
+--c-on-tertiary: light-dark(#ffffff, #452044);
+--c-tertiary-container: light-dark(#ffd2ff, #5c375d);
+--c-on-tertiary-container: light-dark(#2a122a, #ffd2ff);
+--c-tertiary-subtle: light-dark(#ffe2ff, #492948);
+--c-on-tertiary-subtle: light-dark(#5f335d, #f4bef4);
 --c-error: light-dark(#ba1a1a, #ffb4ab);
 --c-on-error: light-dark(#ffffff, #690005);
 --c-error-container: light-dark(#ffdad6, #93000a);

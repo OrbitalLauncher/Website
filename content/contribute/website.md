@@ -2,7 +2,7 @@
 title: Contributing to this website
 section: Contribute
 order: 2
-desc: How the Copper website and wiki are built, and how to edit a page.
+desc: How the Orbital website and wiki are built, and how to edit a page.
 ---
 We are happy to take help with the website and wiki.
 
@@ -20,7 +20,7 @@ style.css       All styles
 
 ## Edit a page
 
-1. Fork [CopperLauncher/Website](https://github.com/CopperLauncher/Website).
+1. Fork [OrbitalLauncher/Website](https://github.com/OrbitalLauncher/Website).
 2. Edit a file in `content`. The top of each file has a title, a section, an order and a one-line description.
 3. Run the build:
 

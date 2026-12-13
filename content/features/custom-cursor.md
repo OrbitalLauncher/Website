@@ -1,12 +1,12 @@
 ---
 title: Custom cursor
-section: Copper features
+section: Orbital features
 order: 6
 desc: Upload, edit and test your own virtual mouse pointer with PNG, CUR or ANI files.
 ---
 Open **Settings**, then **Control customization**, then **Custom cursor**.
 
-1. Tap **Upload file** and pick a PNG, CUR or ANI file. Copper reads the format and rejects anything it cannot parse.
+1. Tap **Upload file** and pick a PNG, CUR or ANI file. Orbital reads the format and rejects anything it cannot parse.
 2. Tap **Edit** to clean it up. The editor has **Flood Erase**, **Eraser** and **Cut All**, with sliders for the flood threshold, sensitivity and eraser size, plus **Undo**.
 3. Use the **Cursor Test Zone** to move your finger around and see how the pointer behaves.
 4. Set the **Cursor size**.

@@ -2,13 +2,13 @@
 title: Installing Java runtimes
 section: FAQ (Android)
 order: 8
-desc: Download a runtime inside Copper, or import one by hand for the no-runtime build.
+desc: Download a runtime inside Orbital, or import one by hand for the no-runtime build.
 ---
 Open **Settings**, then **Java Tweaks**, then **Runtime Manager**.
 
-## Download a runtime inside Copper
+## Download a runtime inside Orbital
 
-Runtimes that are not installed yet (Internal-17, Internal-21 and Internal-25) are listed after the installed ones with a **Download** button. Copper downloads the runtime from the JRE download server, checks it against a signature bundle and installs it. Only one download can run at a time.
+Runtimes that are not installed yet (Internal-17, Internal-21 and Internal-25) are listed after the installed ones with a **Download** button. Orbital downloads the runtime from the JRE download server, checks it against a signature bundle and installs it. Only one download can run at a time.
 
 Java 8 is not listed because it is bundled in the app. Devices with an x86 processor do not get the Java 21 and newer entries.
 

@@ -2,18 +2,14 @@
 title: Community and links
 section: Getting started
 order: 5
-desc: Official Copper Discord, GitHub, and where to find the team's mods.
+desc: Official Orbital GitHub and where to find the team's mods.
 ---
-Copper does not have social media accounts at the moment. These are the official places.
-
-## Discord
-
-Join the [Copper Discord server](https://dsc.gg/CopperLauncher) to chat, get help and share your setups. Only trust this invite, and be careful with invites created by other users.
+Orbital does not have social media accounts at the moment. These are the official places.
 
 ## GitHub
 
-- [Copper-Android](https://github.com/CopperLauncher/Copper-Android) is the launcher source code, releases and the [bug tracker](https://github.com/CopperLauncher/Copper-Android/issues).
-- [Website](https://github.com/CopperLauncher/Website) is this site and its wiki.
+- [Orbital-Launcher](https://github.com/OrbitalLauncher/Orbital-Launcher) is the launcher source code, releases and the [bug tracker](https://github.com/OrbitalLauncher/Orbital-Launcher/issues).
+- [Website](https://github.com/OrbitalLauncher/Website) is this site and its wiki.
 
 ## Mods and projects
 

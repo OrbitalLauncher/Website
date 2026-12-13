@@ -12,4 +12,4 @@ The highest allocation is not the fastest. You can often gain tens of FPS by fin
 
 Change the allocation under **Settings**, **Java Tweaks**, **Memory allocation**. You can tap the number and type it. See [Logs, RAM and sharing](features/logs-and-sharing.html).
 
-Still crashing? Share your log, see [Logs, RAM and sharing](features/logs-and-sharing.html), and ask on [Discord](https://dsc.gg/CopperLauncher).
+Still crashing? Share your log, see [Logs, RAM and sharing](features/logs-and-sharing.html), and ask on [GitHub](https://github.com/OrbitalLauncher/Orbital-Launcher).

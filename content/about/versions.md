@@ -2,11 +2,11 @@
 title: Supported Minecraft versions
 section: About
 order: 3
-desc: Which Minecraft versions and loaders run in Copper, and known exceptions.
+desc: Which Minecraft versions and loaders run in Orbital, and known exceptions.
 ---
-With every new Minecraft release comes the question: will it work in Copper?
+With every new Minecraft release comes the question: will it work in Orbital?
 
-Copper can run almost every version, from `rd-132211` to the 26.x snapshots, including Combat Test versions. Use **Old-alpha**, **Old-beta**, **Snapshot** and **Release** in the version picker to find what you need.
+Orbital can run almost every version, from `rd-132211` to the 26.x snapshots, including Combat Test versions. Use **Old-alpha**, **Old-beta**, **Snapshot** and **Release** in the version picker to find what you need.
 
 ## Mod loaders
 
@@ -24,4 +24,4 @@ Old versions use Java 8 and new ones need a newer runtime. See [Which Java versi
 
 - The 3D Shareware build is broken with GL4ES because of shader compilation errors.
 - Holy GL4ES does not support Minecraft 1.21.6 or newer. Use LTW or MobileGlues.
-- The full list is on the [bug tracker](https://github.com/CopperLauncher/Copper-Android/issues).
+- The full list is on the [bug tracker](https://github.com/OrbitalLauncher/Orbital-Launcher/issues).

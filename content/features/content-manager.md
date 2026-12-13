@@ -1,10 +1,10 @@
 ---
 title: Content manager and browser
-section: Copper features
+section: Orbital features
 order: 2
 desc: Browse and install mods, modpacks, resource packs, shaders, datapacks and worlds, and manage screenshots.
 ---
-Copper has a content browser and a content manager built in. You never have to copy files by hand unless you want to.
+Orbital has a content browser and a content manager built in. You never have to copy files by hand unless you want to.
 
 ## Browse content
 

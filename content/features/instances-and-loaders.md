@@ -1,10 +1,10 @@
 ---
 title: Instances and mod loaders
-section: Copper features
+section: Orbital features
 order: 4
 desc: Creating vanilla, loader and modpack instances, the instance editor, .mrpack export and shortcuts.
 ---
-Copper uses instances instead of profiles. Each instance keeps its own game data, so different mod setups never interfere with each other.
+Orbital uses instances instead of profiles. Each instance keeps its own game data, so different mod setups never interfere with each other.
 
 ## Creating an instance
 
@@ -14,7 +14,7 @@ Tap the instance selector at the bottom right and choose **Create new instance**
 - **Create a loader instance** opens the loader screen with Fabric, Quilt, Legacy Fabric, Forge, NeoForge and Better than Adventure! (BTA). Each one has its own installer screen that returns to where you started.
 - **Create modpack instance** imports a `.mrpack` or CurseForge `.zip`, or one you find in the modpack browser.
 
-NeoForge on Minecraft 26.1 and newer uses four-part version numbers and Copper shows them correctly.
+NeoForge on Minecraft 26.1 and newer uses four-part version numbers and Orbital shows them correctly.
 
 ## The instance editor
 

@@ -8,4 +8,4 @@ Google Chrome can corrupt the download. Use [Firefox](https://play.google.com/st
 
 You can also use [Split APKs Installer (SAI)](https://github.com/Aefyr/SAI) to see the actual error message. Most default installers do not show it.
 
-Copper needs Android 6.0 or newer, so this error also appears on older phones.
+Orbital needs Android 6.0 or newer, so this error also appears on older phones.

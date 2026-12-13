@@ -2,7 +2,7 @@
 title: Custom Java arguments
 section: Going further
 order: 4
-desc: Where to add JVM arguments in Copper and a few common ones.
+desc: Where to add JVM arguments in Orbital and a few common ones.
 ---
 ## Add arguments to one instance
 

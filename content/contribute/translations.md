@@ -1,17 +1,17 @@
 ---
-title: Translating Copper
+title: Translating Orbital
 section: Contribute
 order: 1
 desc: Help translate the launcher into more languages.
 ---
-Copper is translated by its community. Anyone can help.
+Orbital is translated by its community. Anyone can help.
 
 [Open the translator](https://mojolauncher.ru/translate/translator.html)
 
 ## What to translate and what not to
 
 !!! warning "Do not translate these"
-    The name Copper, placeholders such as `%s`, `%d`, `%1$s`, `%.2f`, `<1>`, `</0>` and `\n`, and arrow symbols.
+    The name Orbital, placeholders such as `%s`, `%d`, `%1$s`, `%.2f`, `<1>`, `</0>` and `\n`, and arrow symbols.
 
 Everything else can be translated. Keep the same tone as the English text, and keep it short. Text has to fit buttons on a small screen.
 

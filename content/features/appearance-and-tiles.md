@@ -1,15 +1,15 @@
 ---
 title: Appearance and home tiles
-section: Copper features
+section: Orbital features
 order: 1
 desc: Themes, custom wallpaper, animation styles, force landscape and the movable home screen tiles.
 ---
-Open **Settings** and then **Launcher appearance** to change how Copper looks. Copper is built on Material 3, and the next release moves it to Material 3 Expressive shapes.
+Open **Settings** and then **Launcher appearance** to change how Orbital looks. Orbital is built on Material 3, and the next release moves it to Material 3 Expressive shapes.
 
 ## Theme and colours
 
 - **Theme** follows the system, or forces light or dark.
-- **Color source** lets you use your own colour. Pick any colour or type a hex value and Copper builds the whole theme from it. This works on every supported Android version.
+- **Color source** lets you use your own colour. Pick any colour or type a hex value and Orbital builds the whole theme from it. This works on every supported Android version.
 
 ## Custom background
 
@@ -37,7 +37,7 @@ In landscape the right side of the home screen is a tile board, and so is the le
 - Drag the **corner handle** to resize, and tap the **badge** to remove a tile.
 - Tap **Add left** or **Add right** to add tiles.
 
-Available tiles: Wiki, Discord, Controller settings, Custom controls, Browse content, Manage content, Open game directory, Execute a .jar, Share log file, Instance, Text and Separator.
+Available tiles: Wiki, GitHub, Controller settings, Custom controls, Browse content, Manage content, Open game directory, Execute a .jar, Share log file, Instance, Text and Separator.
 
 An **instance tile** lists the instance with a play button. Its pencil opens Edit instance, Manage content or Browse content. Separator and text tiles can carry your own text.
 

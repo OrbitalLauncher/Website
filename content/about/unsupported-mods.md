@@ -4,7 +4,7 @@ section: About
 order: 4
 desc: Mods that may not work on Android, with workarounds, and clients and mods we do not support.
 ---
-Not everything that works on PC works on a phone. This list is not complete. Much of it comes from PojavLauncher's testing, so results on Copper can differ depending on your renderer. Please report corrections on [Discord](https://dsc.gg/CopperLauncher).
+Not everything that works on PC works on a phone. This list is not complete. Much of it comes from PojavLauncher's testing, so results on Orbital can differ depending on your renderer. Please report corrections on [GitHub](https://github.com/OrbitalLauncher/Orbital-Launcher).
 
 A short version of this list is in the [FAQ](index.html#faq).
 

@@ -1,8 +1,8 @@
 ---
 title: Renderers, ANGLE and drivers
-section: Copper features
+section: Orbital features
 order: 5
-desc: Every renderer in Copper, ANGLE options, renderer plugins, MobileGlues settings and Vulkan drivers.
+desc: Every renderer in Orbital, ANGLE options, renderer plugins, MobileGlues settings and Vulkan drivers.
 ---
 Minecraft needs desktop OpenGL and phones speak OpenGL ES or Vulkan, so a renderer sits in the middle. Pick one under **Settings** and then **Video and renderer**. For a plain-language comparison see [Renderers](faq/renderers.html).
 
@@ -21,24 +21,24 @@ Minecraft needs desktop OpenGL and phones speak OpenGL ES or Vulkan, so a render
 
 ## Renderer plugins
 
-Copper can load renderers from separately installed plugin APKs, using the ZalithLauncher and FCL renderer plugin format. Installed plugins that work on your device show up in the renderer list as **Plugin: name**.
+Orbital can load renderers from separately installed plugin APKs, using the ZalithLauncher and FCL renderer plugin format. Installed plugins that work on your device show up in the renderer list as **Plugin: name**.
 
 ## ANGLE
 
 Under video settings there are two exclusive options:
 
-- **Use ANGLE** uses the ANGLE build that ships with Copper.
+- **Use ANGLE** uses the ANGLE build that ships with Orbital.
 - **Use system ANGLE** uses the one your phone provides. It needs Android 15 or newer.
 
 ANGLE is used by the GL4ES, LTW and MobileGlues families when turned on.
 
 ## MobileGlues settings
 
-The MobileGlues options are part of Copper and open from the video settings:
+The MobileGlues options are part of Orbital and open from the video settings:
 
 - **Renderer settings**: rendering, shader cache size, extensions and advanced options, including ANGLE-only fixes.
 - **Multidraw**: choose the emulation mode globally or per function, reorder with drag handles and run the benchmark.
-- **GL info**: shows what the renderer reports and uses Copper's bundled ANGLE.
+- **GL info**: shows what the renderer reports and uses Orbital's bundled ANGLE.
 - **About**: developers, license and source links.
 
 ## Vulkan drivers

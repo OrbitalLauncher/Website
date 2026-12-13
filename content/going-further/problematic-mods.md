@@ -21,7 +21,7 @@ This is the short version. The [full guide](https://www.mediafire.com/file/3ex8b
 
 1. Install a text editor, an archive manager and RAR from Google Play if you do not have them.
 2. Download the [BTW installer](https://github.com/BTW-Community/legacy-fabric-installer/releases/tag/1.1.1-btw).
-3. In Copper, tap **Execute a .jar**, pick the installer and install.
+3. In Orbital, tap **Execute a .jar**, pick the installer and install.
 4. Launch the game. It will crash and that is normal.
 5. Check the `.jar` in `.minecraft/versions/cursed-fabric-btw-version-name`. If it is not about 5 MB it is corrupted. Replace it with the vanilla 1.5.2 `.jar`, named `cursed-fabric-btw-version-name.jar`.
 6. Create a `1.5.2-custom` version by copying vanilla 1.5.2 and renaming its files. Remove the `client` downloads, change the `id` to `1.5.2-custom`, change `mainClass` from `net.minecraft.launchwrapper.Launch` to `net.minecraft.client.Minecraft`, and remove the `asm-all` dependency downloads.

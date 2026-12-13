@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the Copper wiki: content/**/*.md -> wiki/**/*.html
+"""Build the Orbital wiki: content/**/*.md -> wiki/**/*.html
 
 Usage: pip install markdown && python tools/build.py
 Links inside content use paths relative to the wiki folder (faq/renderers.html).
@@ -12,13 +12,13 @@ import markdown
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "content"
 OUT = ROOT / "wiki"
-REPO_EDIT = "https://github.com/CopperLauncher/Website/edit/main/content/"
-BASE_URL = "https://copperlauncher.github.io/"
+REPO_EDIT = "https://github.com/OrbitalLauncher/Website/edit/main/content/"
+BASE_URL = "https://orbitallauncher.github.io/"
 
 # folder -> sidebar group title, in display order
 GROUPS = [
     ("getting-started", "Getting started", "i-play"),
-    ("features", "Copper features", "i-bolt"),
+    ("features", "Orbital features", "i-bolt"),
     ("going-further", "Going further", "i-tune"),
     ("faq", "FAQ", "i-help"),
     ("about", "About", "i-flag"),
@@ -102,10 +102,10 @@ def head(title, desc, depth):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{html.escape(title)} - Copper Wiki</title>
+<title>{html.escape(title)} - Orbital Wiki</title>
 <meta name="description" content="{html.escape(desc)}">
-<meta name="theme-color" content="#c05836">
-<meta property="og:title" content="{html.escape(title)} - Copper Wiki">
+<meta name="theme-color" content="#5865f2">
+<meta property="og:title" content="{html.escape(title)} - Orbital Wiki">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:image" content="{r}images/logo.webp">
 <link rel="icon" type="image/webp" href="{r}images/logo.webp">
@@ -130,9 +130,9 @@ def nav(depth, current):
     return f'''{sprite()}
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav" id="top-nav">
-  <a class="brand layer" href="{r}index.html" aria-label="Copper Launcher home">
+  <a class="brand layer" href="{r}index.html" aria-label="Orbital Launcher home">
     <img src="{r}images/logo.webp" alt="" width="36" height="36">
-    <span>Copper</span>
+    <span>Orbital</span>
   </a>
   <nav class="nav__links" aria-label="Main">
     {a("Home", r + "index.html", "home")}
@@ -146,8 +146,8 @@ def nav(depth, current):
       <svg class="icon" id="themeIconMoon" aria-hidden="true"><use href="#i-moon"/></svg>
       <svg class="icon" id="themeIconSun" aria-hidden="true" hidden><use href="#i-sun"/></svg>
     </button>
-    <a class="btn btn--icon btn--sm layer nav__discord" href="https://dsc.gg/CopperLauncher" target="_blank" rel="noopener noreferrer" aria-label="Discord">
-      <svg class="icon" viewBox="0 0 127.14 96.36" aria-hidden="true"><use href="#i-discord"/></svg>
+    <a class="btn btn--icon btn--sm layer nav__discord" href="https://github.com/OrbitalLauncher/Orbital-Launcher" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+      <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><use href="#i-discord"/></svg>
     </a>
     <a class="btn btn--filled btn--sm nav__get" href="{r}index.html#download">
       {icon("i-download", "icon icon-sm")}<span>Get app</span>
@@ -163,14 +163,14 @@ def footer(depth):
   <div class="footer__in">
     <div class="footer__row">
       <nav aria-label="Footer">
-        <a href="https://github.com/CopperLauncher/Copper-Android" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://dsc.gg/CopperLauncher" target="_blank" rel="noopener noreferrer">Discord</a>
+        <a href="https://github.com/OrbitalLauncher/Orbital-Launcher" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/OrbitalLauncher/Orbital-Launcher" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="{r}wiki/index.html">Wiki</a>
         <a href="{r}wiki/changelog.html">Changelog</a>
         <a href="{r}index.html#credits">Credits</a>
-        <a href="https://github.com/CopperLauncher/Copper-android/blob/v3_openjdk/LICENSE" target="_blank" rel="noopener noreferrer">License</a>
+        <a href="https://github.com/OrbitalLauncher/Orbital-Launcher/blob/v3_openjdk/LICENSE" target="_blank" rel="noopener noreferrer">License</a>
       </nav>
-      <p class="fine">&copy; 2026 CopperLauncher &middot; Licensed under GNU LGPLv3 &middot; Parts of this wiki are adapted from the <a href="https://pojavlauncher.app/" target="_blank" rel="noopener noreferrer">PojavLauncher wiki</a></p>
+      <p class="fine">&copy; 2026 OrbitalLauncher &middot; Licensed under GNU LGPLv3 &middot; Parts of this wiki are adapted from the <a href="https://pojavlauncher.app/" target="_blank" rel="noopener noreferrer">PojavLauncher wiki</a></p>
     </div>
   </div>
 </footer>
@@ -264,18 +264,18 @@ def hub_html(pages):
         cards.append(f'<section class="hub-card {TONES[n % len(TONES)]}"><h2>{icon(ic)}{title}</h2><ul>{lis}</ul></section>')
     cl = [p for p in pages if p["slug"] == "changelog"][0]
     cards.append(f'<section class="hub-card t-e"><h2>{icon("i-refresh")}Patch notes</h2><ul><li><a href="changelog.html"><b>{cl["title"]}</b><small>{html.escape(cl["desc"])}</small></a></li></ul></section>')
-    return f'''{head("Wiki", "Guides, features and answers for the Copper Android launcher.", depth)}{nav(depth, "wiki")}
+    return f'''{head("Wiki", "Guides, features and answers for the Orbital Android launcher.", depth)}{nav(depth, "wiki")}
 <main id="main" class="wrap hub">
   <div class="section-head">
     <span class="kicker">{icon("i-book")}<span>Wiki</span></span>
-    <h1 class="headline">Everything about Copper</h1>
-    <p class="lede">Install guides, a tour of what Copper adds on top of MojoLauncher, fixes for common problems and more.</p>
+    <h1 class="headline">Everything about Orbital</h1>
+    <p class="lede">Install guides, a tour of what Orbital adds on top of MojoLauncher, fixes for common problems and more.</p>
     <label class="side__search hub__search">{icon("i-help", "icon icon-sm")}<input id="hubFilter" type="search" placeholder="Search the wiki" aria-label="Search the wiki"></label>
   </div>
   <div class="hub-grid">
 {chr(10).join(cards)}
   </div>
-  <p class="note hub__note">Copper is Android only for now. Not finding something? Ask on <a href="https://dsc.gg/CopperLauncher" target="_blank" rel="noopener noreferrer">Discord</a>.</p>
+  <p class="note hub__note">Orbital is Android only for now. Not finding something? Ask on <a href="https://github.com/OrbitalLauncher/Orbital-Launcher" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
 </main>
 {footer(depth)}'''
 

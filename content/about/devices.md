@@ -2,12 +2,12 @@
 title: Device requirements
 section: About
 order: 1
-desc: Minimum and recommended phones for running Minecraft: Java Edition with Copper.
+desc: Minimum and recommended phones for running Minecraft: Java Edition with Orbital.
 ---
 - **Minimum** means 60 or more average FPS on 1.12.2 with [OptiFine](https://optifine.net/downloads) at the lowest settings.
 - **Recommended** means 60 or more average FPS on 1.21.4 with OptiFine, render distance 10, smooth lighting, all animations and 75% resolution.
 
-The hardware numbers come from PojavLauncher's device testing. Copper shares the same game runtime, but newer Minecraft versions and heavy modpacks need more than this.
+The hardware numbers come from PojavLauncher's device testing. Orbital shares the same game runtime, but newer Minecraft versions and heavy modpacks need more than this.
 
 ## Android
 
@@ -29,4 +29,4 @@ Chromebooks have similar requirements. The Android version does not matter as lo
 
 ## iOS
 
-There is no iOS or iPadOS version of Copper yet.
+There is no iOS or iPadOS version of Orbital yet.

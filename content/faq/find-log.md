@@ -11,9 +11,9 @@ Pressing **Share log file** on the home screen is usually enough, and **Share to
 `/storage/emulated/0/Android/data/com.maxjubayeryt.copper/files/latestlog.txt`
 
 1. Install a file manager that can see app folders, for example [Files by Marc](https://play.google.com/store/apps/details?id=com.marc.files).
-2. Open the menu in the top left, pick Copper, then `latestlog.txt`.
+2. Open the menu in the top left, pick Orbital, then `latestlog.txt`.
 
-If Copper does not appear in the menu, open or close Copper once. If that does not help, restart your phone. [ZArchiver](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver) or [MiXplorer](https://mixplorer.com/) with [Shizuku](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api) also work.
+If Orbital does not appear in the menu, open or close Orbital once. If that does not help, restart your phone. [ZArchiver](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver) or [MiXplorer](https://mixplorer.com/) with [Shizuku](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api) also work.
 
 ## Android 9 and older
 

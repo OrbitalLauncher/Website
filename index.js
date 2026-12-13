@@ -1,10 +1,10 @@
-/* Copper Launcher site — behaviour
+/* Orbital Launcher site — behaviour
    Theme toggle · language (EN/RU) · scroll-spy · reveal · tabs · dialog ·
    gallery · copy button · live GitHub releases. No dependencies. */
 (function () {
   "use strict";
 
-  var REPO = "CopperLauncher/Copper-Android";
+  var REPO = "OrbitalLauncher/Orbital-Android";
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var root = document.documentElement;
@@ -31,14 +31,14 @@
     "nav.wiki": "Вики", "nav.changelog": "Изменения", "wiki.more": "Открыть всю вики", "nav.faq": "FAQ", "nav.get": "Скачать",
     "hero.badge": "Бесплатный и открытый",
     "hero.title1": "Minecraft: Java", "hero.title2": "прямо у тебя в кармане.",
-    "hero.lede": "Copper — лаунчер, который позволяет играть в Minecraft: Java Edition на Android с модами, шейдерами и почти любой версией игры.",
+    "hero.lede": "Orbital — лаунчер, который позволяет играть в Minecraft: Java Edition на Android с модами, шейдерами и почти любой версией игры.",
     "hero.download": "Скачать", "hero.source": "Исходный код",
     "hero.sub": "На базе PojavLauncher и MojoLauncher · Лицензия LGPLv3",
     "stats.stars": "Звёзд", "stats.downloads": "Загрузок",
     "about.kicker": "О лаунчере", "about.title": "Настоящий Java Edition без ПК",
-    "about.lede": "Copper запускает полноценный Minecraft: Java Edition на Android — быстро, удобно и с полной поддержкой модов.",
-    "about.what": "Что такое Copper?",
-    "about.p1": "Copper — это лаунчер Minecraft: Java Edition для Android, основанный на PojavLauncher и MojoLauncher. Он запускает практически все версии игры: от самой первой rd-132211 до свежих снапшотов 26.x, включая сборки Combat Test.",
+    "about.lede": "Orbital запускает полноценный Minecraft: Java Edition на Android — быстро, удобно и с полной поддержкой модов.",
+    "about.what": "Что такое Orbital?",
+    "about.p1": "Orbital — это лаунчер Minecraft: Java Edition для Android, основанный на PojavLauncher и MojoLauncher. Он запускает практически все версии игры: от самой первой rd-132211 до свежих снапшотов 26.x, включая сборки Combat Test.",
     "about.mods": "Моды без лишних хлопот",
     "about.p2": "Ставьте модлоадеры и моды вроде OptiFine через обычные .jar-установщики — или скачивайте всё прямо из встроенного каталога лаунчера.",
     "features.kicker": "Возможности", "features.title": "Всё, что нужно для комфортной игры",
@@ -47,7 +47,7 @@
     "f.browse.t": "Каталог контента", "f.browse.p": "Ищите, скачивайте и обновляйте моды, сборки, ресурспаки, шейдеры, датапаки и миры с Modrinth и CurseForge прямо в приложении.",
     "f.packs.t": "Импорт и экспорт сборок", "f.packs.p": "Устанавливайте сборки .mrpack и CurseForge .zip в пару нажатий и экспортируйте свои экземпляры в .mrpack.",
     "f.inst.t": "Изолированные сборки", "f.inst.p": "Каждый экземпляр хранит свои файлы отдельно, имеет свою иконку и ярлык на главном экране. Fabric, Quilt, Forge и NeoForge ставятся прямо в лаунчере.",
-    "f.logs.t": "Быстрая отправка логов", "f.logs.p": "Загружайте логи на mclo.gs в один клик прямо из Copper или делитесь ими в виде файла.",
+    "f.logs.t": "Быстрая отправка логов", "f.logs.p": "Загружайте логи на mclo.gs в один клик прямо из Orbital или делитесь ими в виде файла.",
     "f.skins.t": "Менеджер скинов", "f.skins.p": "Управляйте скинами и плащами аккаунтов Microsoft и локальных аккаунтов с 3D-превью. Для Ely.by открывается ely.by/skins.",
     "f.render.t": "Рендереры на выбор", "f.render.p": "Holy GL4ES, LTW, MobileGlues, SFPEW, Zink, ANGLE и плагины рендереров — подберите вариант под своё железо и моды.",
     "f.tiles.t": "Плитки главного экрана", "f.tiles.p": "Двигайте плитки, меняйте их размер и делитесь своей раскладкой в виде файла. Доступно в ночных сборках.",
@@ -68,8 +68,8 @@
     "comm.lede": "Есть вопрос, нашли баг или хотите помочь проекту? Мы всегда на связи.",
     "cred.kicker": "Благодарности", "cred.title": "Создано на базе открытого ПО",
     "cred.lede": "Сторонние библиотеки, их лицензии и исходный код.",
-    "outro.title": "Готовы начать?", "outro.body": "Скачайте Copper и запускайте Minecraft: Java Edition прямо на телефоне.", "outro.play": "Играть",
-    "dlg.title": "Скачать Copper", "dlg.gh": "Скачать актуальный APK с GitHub",
+    "outro.title": "Готовы начать?", "outro.body": "Скачайте Orbital и запускайте Minecraft: Java Edition прямо на телефоне.", "outro.play": "Играть",
+    "dlg.title": "Скачать Orbital", "dlg.gh": "Скачать актуальный APK с GitHub",
     "dlg.nightly": "Ранние сборки — могут быть нестабильны", "dlg.buildT": "Собрать из исходников", "dlg.build": "Инструкция в репозитории GitHub", "dlg.close": "Закрыть",
     "rel.gh": "Открыть на GitHub", "rel.apk": "Скачать APK",
     "js.copied": "Скопировано", "js.out": "уже вышла", "js.theme": "Сменить тему",

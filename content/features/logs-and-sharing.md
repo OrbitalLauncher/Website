@@ -1,6 +1,6 @@
 ---
 title: Logs, RAM and sharing
-section: Copper features
+section: Orbital features
 order: 7
 desc: Share logs to mclo.gs, the log screen, and setting memory by typing a number.
 ---

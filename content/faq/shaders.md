@@ -10,7 +10,7 @@ Support depends heavily on your GPU. Mali GPUs have more bugs than Adreno.
 
 ## Tested shader packs
 
-This list is inherited from the PojavLauncher project and was tested with LTW. Please report what works on Copper in our [bug tracker](https://github.com/CopperLauncher/Copper-Android/issues) or on [Discord](https://dsc.gg/CopperLauncher).
+This list is inherited from the PojavLauncher project and was tested with LTW. Please report what works on Orbital in our [bug tracker](https://github.com/OrbitalLauncher/Orbital-Launcher/issues) or on [GitHub](https://github.com/OrbitalLauncher/Orbital-Launcher).
 
 | Status | Shader | Notes | Last checked | Tested on |
 |---|---|---|---|---|

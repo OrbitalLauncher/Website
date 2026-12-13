@@ -2,9 +2,9 @@
 title: Changelog
 section: Patch notes
 order: 1
-desc: What changed in every Copper release, from 1.0.0 to the current development builds.
+desc: What changed in every Orbital release, from 1.0.0 to the current development builds.
 ---
-Release notes for Copper. The newest builds are always on the [releases page](https://github.com/CopperLauncher/Copper-Android/releases), and early builds are on [nightly.link](https://nightly.link/CopperLauncher/Copper-Android/workflows/android/v3_openjdk?preview).
+Release notes for Orbital. The newest builds are always on the [releases page](https://github.com/OrbitalLauncher/Orbital-Launcher/releases), and early builds are on [nightly.link](https://nightly.link/OrbitalLauncher/Orbital-Launcher/workflows/android/v3_openjdk?preview).
 
 ## 1.0.3 (in development) {: #v1-0-3 }
 
@@ -15,7 +15,7 @@ Available in nightly builds. Not a release yet.
 - Material 3 Expressive shapes, tonal cards, pill buttons, soft text fields and chips, and thick rounded progress bars. Menu buttons and tab chips square off while pressed and go pill while selected.
 - A morphing loading shape replaces every spinner, and linear indicators replace the old horizontal progress bars.
 - New **Animation style** setting with 20 styles that drive screen transitions, dialogs, lists and the button press effect.
-- Wiki button now opens the new Copper website.
+- Wiki button now opens the new Orbital website.
 
 **Home screen**
 
@@ -29,7 +29,7 @@ Available in nightly builds. Not a release yet.
 - Legacy Fabric and BTA chips in the content filters, and the loader is stored on the instance so they are not detected as plain Fabric.
 - Renderer plugin support, using the ZalithLauncher and FCL plugin format.
 - NeoForge 26.1 and newer show correct four-part versions.
-- MobileGlues benchmark and GL info use Copper's bundled ANGLE.
+- MobileGlues benchmark and GL info use Orbital's bundled ANGLE.
 
 **Downloads and logs**
 
@@ -42,7 +42,7 @@ Available in nightly builds. Not a release yet.
 **Highlights**
 
 - Vulkan driver manager (AdrenoTools): import custom Vulkan drivers in the video settings. From MojoLauncher.
-- MobileGlues settings are now normal preference fragments inside Copper. No more separate activity or Compose UI.
+- MobileGlues settings are now normal preference fragments inside Orbital. No more separate activity or Compose UI.
 - Skin manager for local and Ely.by accounts. The cape list is cached for a week and has an offline fallback.
 - Browse and manage worlds, datapacks and screenshots. `.mrpack` export.
 - Many fixes to the downloader, touch input and cursor, from MojoLauncher.
@@ -115,11 +115,11 @@ Contributors: MaxJubayerYT, ImEX21, JustNotJhon, grosioso and Promastergame, plu
 
 ## 1.0.0 (2026-10-07) {: #v1-0-0 }
 
-The first Copper release. What changed from MojoLauncher to Copper:
+The first Orbital release. What changed from MojoLauncher to Orbital:
 
 - MobileGlues renderer, by WOOD6563.
 - In-app Minecraft skin and cape manager.
-- Content manager and browser, ported from the earlier Copper app.
+- Content manager and browser, ported from the earlier Orbital app.
 - Share logs to mclo.gs.
 - Tap the RAM value to type the amount.
 - The launcher is fully Material 3 with themes.
@@ -131,6 +131,6 @@ The first Copper release. What changed from MojoLauncher to Copper:
 
 Offline mode has been replaced by local accounts. A local account still lets you play Minecraft offline, but it does not let you download Minecraft. To download the game you have to sign in with an online account (Microsoft or Mojang) that owns Minecraft.
 
-Copper does not support piracy and never will. You must buy Minecraft legally and follow Mojang's Terms of Service. You can buy Minecraft on [minecraft.net](https://www.minecraft.net/).
+Orbital does not support piracy and never will. You must buy Minecraft legally and follow Mojang's Terms of Service. You can buy Minecraft on [minecraft.net](https://www.minecraft.net/).
 
 This note is adapted from the PojavLauncher patch notes.

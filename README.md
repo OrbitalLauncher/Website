@@ -1,6 +1,6 @@
-# Copper Site
+# Orbital Site
 
-Static, single-page website for [Copper Launcher](https://github.com/CopperLauncher/Copper-Android), a Minecraft: Java Edition launcher for Android. Designed in Material 3 Expressive.
+Static, single-page website for [Orbital Launcher](https://github.com/OrbitalLauncher/Orbital-Launcher), a Minecraft: Java Edition launcher for Android. Designed in Material 3 Expressive.
 
 ## Files
 

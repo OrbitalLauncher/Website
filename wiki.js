@@ -1,4 +1,4 @@
-/* Copper wiki: theme toggle, mobile menu, page filter, table of contents highlight, copy buttons */
+/* Orbital wiki: theme toggle, mobile menu, page filter, table of contents highlight, copy buttons */
 (function () {
   "use strict";
   var $ = function (s, r) { return (r || document).querySelector(s); };

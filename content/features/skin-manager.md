@@ -1,6 +1,6 @@
 ---
 title: Skins and capes
-section: Copper features
+section: Orbital features
 order: 3
 desc: The built-in skin and cape manager for Microsoft and local accounts, and Ely.by skins.
 ---
@@ -25,7 +25,7 @@ Local accounts get the same editor.
 
 ## Ely.by accounts
 
-The edit button opens [ely.by/skins](https://ely.by/skins), because Ely.by has no skin API Copper can use.
+The edit button opens [ely.by/skins](https://ely.by/skins), because Ely.by has no skin API Orbital can use.
 
 ## Screenshots
 
