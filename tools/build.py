@@ -108,7 +108,7 @@ def head(title, desc, depth):
 <meta property="og:title" content="{html.escape(title)} - Orbital Wiki">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:image" content="{r}images/logo.webp">
-<link rel="icon" type="image/webp" href="{r}images/logo.webp">
+<link rel="icon" type="image/webp" href="{r}images/logo.webp?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@300..800&display=swap">
