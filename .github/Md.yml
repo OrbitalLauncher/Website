@@ -1,0 +1,136 @@
+name: Rebrand site to Orbital
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rebrand:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install wiki builder
+        run: pip install markdown
+
+      - name: Rebrand text, links and colours
+        run: |
+          cat > /tmp/rebrand.py <<'PYEOF'
+          import math, re, glob, pathlib
+
+          NEW_REPO = 'github.com/OrbitalLauncher/Orbital-Launcher'
+
+          # ---------- colour maths (rotate the copper palette to blurple, keep lightness) ----------
+          def s2l(c):
+              c /= 255
+              return c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
+          def l2s(c):
+              return 12.92 * c if c <= 0.0031308 else 1.055 * c ** (1 / 2.4) - 0.055
+          def to_oklch(h):
+              r, g, b = [s2l(int(h[i:i+2], 16)) for i in (1, 3, 5)]
+              l = 0.4122214708*r + 0.5363325363*g + 0.0514459929*b
+              m = 0.2119034982*r + 0.6806995451*g + 0.1073969566*b
+              s = 0.0883024619*r + 0.2817188376*g + 0.6299787005*b
+              l, m, s = [x ** (1/3) for x in (l, m, s)]
+              L = 0.2104542553*l + 0.7936177850*m - 0.0040720468*s
+              a = 1.9779984951*l - 2.4285922050*m + 0.4505937099*s
+              bb = 0.0259040371*l + 0.7827717662*m - 0.8086757660*s
+              return L, math.hypot(a, bb), math.degrees(math.atan2(bb, a)) % 360
+          def from_oklch(L, C, H):
+              def rgb(C):
+                  a = C * math.cos(math.radians(H)); b = C * math.sin(math.radians(H))
+                  l = (L + 0.3963377774*a + 0.2158037573*b) ** 3
+                  m = (L - 0.1055613458*a - 0.0638541728*b) ** 3
+                  s = (L - 0.0894841775*a - 1.2914855480*b) ** 3
+                  return (4.0767416621*l - 3.3077115913*m + 0.2309699292*s,
+                          -1.2684380046*l + 2.6097574011*m - 0.3413193965*s,
+                          -0.0041960863*l - 0.7034186147*m + 1.7076147010*s)
+              lo, hi = 0.0, C
+              r = rgb(C)
+              if all(-1e-6 <= x <= 1 + 1e-6 for x in r):
+                  c = r
+              else:
+                  for _ in range(40):
+                      mid = (lo + hi) / 2
+                      if all(-1e-6 <= x <= 1 + 1e-6 for x in rgb(mid)): lo = mid
+                      else: hi = mid
+                  c = rgb(lo)
+              return '#%02x%02x%02x' % tuple(round(max(0, min(1, l2s(max(0, min(1, x))))) * 255) for x in c)
+
+          delta = (to_oklch('#5865F2')[2] - to_oklch('#9a4521')[2]) % 360
+          def boost(name):
+              if 'tertiary' in name: return 1.2
+              if 'secondary' in name: return 1.25
+              if 'primary' in name: return 1.6
+              return 1.0
+
+          def recolor_css(path):
+              out = []
+              for line in pathlib.Path(path).read_text(encoding='utf-8').splitlines(keepends=True):
+                  m = re.match(r'\s*(--c-[a-z-]+):', line)
+                  if m and not re.search(r'error|success', m.group(1)):
+                      name = m.group(1)
+                      line = re.sub(r'#[0-9a-fA-F]{6}',
+                                    lambda h: from_oklch(to_oklch(h.group(0))[0], to_oklch(h.group(0))[1] * boost(name),
+                                                         (to_oklch(h.group(0))[2] + delta) % 360), line)
+                  out.append(line)
+              text = ''.join(out).replace('Seed: copper (#C05836)', 'Seed: blurple (#5865F2)')
+              pathlib.Path(path).write_text(text, encoding='utf-8')
+
+          # ---------- text rebrand ----------
+          GH_ICON = ('<symbol id="i-discord" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8C0 11.54 2.29 14.53 5.47 15.59C5.87 15.66 6.02 15.42 6.02 15.21C6.02 15.02 6.01 14.39 6.01 13.72C4 14.09 3.48 13.23 3.32 12.78C3.23 12.55 2.84 11.84 2.5 11.65C2.22 11.5 1.82 11.13 2.49 11.12C3.12 11.11 3.57 11.7 3.72 11.94C4.44 13.15 5.59 12.81 6.05 12.6C6.12 12.08 6.33 11.73 6.56 11.53C4.78 11.33 2.92 10.64 2.92 7.58C2.92 6.71 3.23 5.99 3.74 5.43C3.66 5.23 3.38 4.41 3.82 3.31C3.82 3.31 4.49 3.1 6.02 4.13C6.66 3.95 7.34 3.86 8.02 3.86C8.7 3.86 9.38 3.95 10.02 4.13C11.55 3.09 12.22 3.31 12.22 3.31C12.66 4.41 12.38 5.23 12.3 5.43C12.81 5.99 13.12 6.7 13.12 7.58C13.12 10.65 11.25 11.33 9.47 11.53C9.76 11.78 10.01 12.26 10.01 13.01C10.01 14.08 10 14.94 10 15.21C10 15.42 10.15 15.67 10.55 15.59C13.71 14.53 16 11.53 16 8C16 3.58 12.42 0 8 0Z"/></symbol>')
+
+          def rebrand_text(text, is_html):
+              # wording fixes that must happen before the generic Discord -> GitHub swap
+              text = re.sub(r'## Discord\n\nJoin the \[Copper Discord server\]\([^)]*\)[^\n]*\n\n', '', text)
+              text = text.replace('Official Copper Discord, GitHub,', 'Official Copper GitHub')
+              text = text.replace('Join the [Discord server](https://dsc.gg/CopperLauncher)', 'Find us on [GitHub](https://dsc.gg/CopperLauncher)')
+              text = text.replace('[Copper-Android]', '[Orbital-Launcher]')
+              text = text.replace('<h3>Discord</h3><p>Chat with the community, get help, and share your setups.</p>',
+                                  '<h3>GitHub</h3><p>Follow development, get help and share your setups.</p>')
+              # links first
+              text = re.sub(r'https://dsc\.gg/CopperLauncher', 'https://' + NEW_REPO, text)
+              text = re.sub(r'nightly\.link/CopperLauncher/Copper-Android', 'nightly.link/OrbitalLauncher/Orbital-Launcher', text, flags=re.I)
+              text = re.sub(r'github\.com/CopperLauncher/Copper-Android', NEW_REPO, text, flags=re.I)
+              text = re.sub(r'github\.com/CopperLauncher/Website', 'github.com/OrbitalLauncher/Website', text, flags=re.I)
+              text = re.sub(r'copperlauncher\.github\.io', 'orbitallauncher.github.io', text, flags=re.I)
+              # Discord -> GitHub (mod names such as Discord-RPC stay)
+              text = re.sub(r'Discord(?![- ]?RPC)', 'GitHub', text)
+              text = re.sub(r'GitHub or (?:on )?(?:the )?GitHub', 'GitHub', text)
+              text = re.sub(r'GitHub (?:and|or|&) GitHub', 'GitHub', text)
+              # name
+              text = text.replace('Copper', 'Orbital').replace('COPPER', 'ORBITAL')
+              if is_html:
+                  text = re.sub(r'<symbol id="i-discord".*?</symbol>', GH_ICON, text, flags=re.S)
+                  text = re.sub(r'<svg([^>]*)viewBox="0 0 127\.14 96\.36"([^>]*)><use href="#i-discord"',
+                                r'<svg\1viewBox="0 0 16 16"\2><use href="#i-discord"', text)
+                  text = text.replace('#c05836', '#5865f2').replace('#C05836', '#5865F2')
+              return text
+
+          files = ['index.html', 'index.js', 'wiki.js', 'style.css', 'README.md', 'tools/build.py'] + glob.glob('content/**/*.md', recursive=True)
+          for f in files:
+              p = pathlib.Path(f)
+              if not p.exists(): continue
+              old = p.read_text(encoding='utf-8')
+              new = rebrand_text(old, f.endswith(('.html', '.py')))
+              if new != old: p.write_text(new, encoding='utf-8')
+          recolor_css('style.css')
+          PYEOF
+          python3 /tmp/rebrand.py
+
+      - name: Rebuild the wiki
+        run: python3 tools/build.py
+
+      - name: Commit and push
+        run: |
+          git diff --stat | tail -1
+          if git diff --quiet; then
+            echo "Nothing to change"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -am "Rebrand site to Orbital"
+            git push
+          fi
