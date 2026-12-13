@@ -1,0 +1,32 @@
+name: Fix tab icon and title
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Refresh tab icon and set title
+        run: |
+          pip install markdown
+          sed -i '/rel="icon"/ s/logo\.webp[^"]*/logo.webp?v=2/' index.html tools/build.py
+          sed -i 's#<title>Orbital Android</title>#<title>Orbital Launcher</title>#' index.html
+          python3 tools/build.py
+
+      - name: Commit and push
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to change"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh favicon and set title"
+            git push
+          fi
