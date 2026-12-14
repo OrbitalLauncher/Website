@@ -2,7 +2,7 @@
 title: Building from source
 section: Getting started
 order: 2
-desc: Clone Orbital-Android with its submodules and build the APK with Gradle.
+desc: Clone Orbital-Launcher with its submodules and build the APK with Gradle.
 ---
 Building takes time, a good connection and some patience. Building on a phone with [Termux](https://termux.dev) can work, but we cannot help with it.
 
@@ -10,7 +10,7 @@ Building takes time, a good connection and some patience. Building on a phone wi
 
 ```
 git clone --recursive https://github.com/OrbitalLauncher/Orbital-Launcher
-cd Orbital-Android
+cd Orbital-Launcher
 ```
 
 The `glfw`, `mojoexec`, `sdl` and `NoBlocklist` folders are git submodules, so `--recursive` matters. If you already cloned without it, run `git submodule update --init --recursive`.

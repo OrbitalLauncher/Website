@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Building from source - Orbital Wiki</title>
-<meta name="description" content="Clone Orbital-Android with its submodules and build the APK with Gradle.">
+<meta name="description" content="Clone Orbital-Launcher with its submodules and build the APK with Gradle.">
 <meta name="theme-color" content="#5865f2">
 <meta property="og:title" content="Building from source - Orbital Wiki">
-<meta property="og:description" content="Clone Orbital-Android with its submodules and build the APK with Gradle.">
+<meta property="og:description" content="Clone Orbital-Launcher with its submodules and build the APK with Gradle.">
 <meta property="og:image" content="../../images/logo.webp">
 <link rel="icon" type="image/webp" href="../../images/logo.webp?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -114,12 +114,12 @@
 <main id="main" class="doc">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Wiki</a><span>/</span><span>Getting started</span></nav>
 <h1 class="headline doc__title">Building from source</h1>
-<p class="doc__desc">Clone Orbital-Android with its submodules and build the APK with Gradle.</p>
+<p class="doc__desc">Clone Orbital-Launcher with its submodules and build the APK with Gradle.</p>
 <article class="md doc__body">
 <p>Building takes time, a good connection and some patience. Building on a phone with <a href="https://termux.dev">Termux</a> can work, but we cannot help with it.</p>
 <h2 id="get-the-code">Get the code</h2>
 <pre><code>git clone --recursive https://github.com/OrbitalLauncher/Orbital-Launcher
-cd Orbital-Android
+cd Orbital-Launcher
 </code></pre>
 <p>The <code>glfw</code>, <code>mojoexec</code>, <code>sdl</code> and <code>NoBlocklist</code> folders are git submodules, so <code>--recursive</code> matters. If you already cloned without it, run <code>git submodule update --init --recursive</code>.</p>
 <h2 id="build-the-launcher">Build the launcher</h2>

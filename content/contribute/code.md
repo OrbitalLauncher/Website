@@ -2,7 +2,7 @@
 title: Contributing code
 section: Contribute
 order: 3
-desc: How to send a change to Orbital-Android.
+desc: How to send a change to Orbital-Launcher.
 ---
 Contributions are welcome and not only code. You can help shape up the wiki, report bugs or translate.
 
